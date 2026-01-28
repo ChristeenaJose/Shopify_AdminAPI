@@ -1,0 +1,8 @@
+.DS_Store
+.env
+data/users.json
+api/shopify_api_log.txt
+node_modules/
+vendor/
+.vscode/
+.antigravity/
